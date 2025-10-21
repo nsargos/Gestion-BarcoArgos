@@ -6,13 +6,13 @@
 
 ## 🔑 Obtener Token
 
-**API Key (solo lectura):** `AK_BANCOARGOS_READONLY_1A2B3C`  
-**API Key (lectura + escritura):** `AK_BANCOARGOS_FULL_9X8Y7Z`
+**API Key (solo lectura):** ``  
+**API Key (lectura + escritura):** ``
 
 **Comando:**
 ```bash
 curl -s -X POST http://34.67.27.91:5000/token \
-  -H "X-API-KEY: AK_BANCOARGOS_READONLY_1A2B3C"
+  -H "X-API-KEY: "
 ```
 
 **Ejemplo Salida:**
@@ -28,7 +28,7 @@ curl -s -X POST http://34.67.27.91:5000/token \
 
 ```bash
 TOKEN=$(curl -s -X POST http://34.67.27.91:5000/token \
-  -H "X-API-KEY: AK_BANCOARGOS_READONLY_1A2B3C" | jq -r .access_token)
+  -H "X-API-KEY: " | jq -r .access_token)
 ```
 
 **💳 Consultar Transacciones**
@@ -47,11 +47,11 @@ curl -s -H "Authorization: Bearer $TOKEN" \
 
 **👥 Consultar Usuarios**
 
-**Admin Secret: S3cr3t!BancoArg0s2025#**
+**Admin Secret: **
 
 ```bash
 curl -s 'http://34.67.27.91:5000/usuarios' \
-  -H 'X-ADMIN-SECRET: S3cr3t!BancoArg0s2025#' | jq .
+  -H 'X-ADMIN-SECRET: #' | jq .
 ```
 
 #### Notas:
